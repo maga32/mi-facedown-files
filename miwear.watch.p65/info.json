@@ -12,15 +12,15 @@
     "feed_watchface_list": [
       {
         "id": "611171722",
-        "display_name": "DailyBrief_v.2.0",
+        "display_name": "DailyBrief_v.3.0_Classic",
         "tabName": "watchface",
         "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611171722_img.png",
         "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611171722_aod.png",
-        "introduction": "",
+        "introduction": "15가지 조합 스타일 적용\n- 워치페이스를 길게 눌러 편집에 들어가서 위아래로 넘기며 원하는 워치페이스 선택 가능\n\n강수 확률 수정\n- 강수 확률에서 지금 날씨 상태를 글자로 표기",
         "publish_name": "봉사",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611171722.bin",
         "price": 0,
-        "download_count": 122
+        "download_count": 123
       },
       {
         "id": "611231950",
@@ -68,7 +68,7 @@
         "publish_name": "봉사",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611171516.bin",
         "price": 0,
-        "download_count": 34
+        "download_count": 35
       },
       {
         "id": "611151925",
