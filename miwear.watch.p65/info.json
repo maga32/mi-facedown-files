@@ -11,6 +11,30 @@
     },
     "feed_watchface_list": [
       {
+        "id": "612221120",
+        "display_name": "Camera+",
+        "tabName": "quickApp",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221120_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221120_aod.png",
+        "introduction": "* MiFaceDown앱 0.9.16버전 이상과 연동하여 사용하실 수 있습니다.\n\n실시간으로 구도를 확인하며 사진을 찍을 수 있는 카메라앱입니다.\n\n플래시, 타이머, 동영상-사진 모드 전환, 카메라전환, 줌인, 줌아웃을 지원합니다.\n\n자세한내용은 아래를 참고해주세요.\nhttps://github.com/maga32/RedmiWatch-QuickApps/tree/main/RedmiWatch-CameraPlus",
+        "publish_name": "룽즈",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221120.rpk",
+        "price": 0,
+        "download_count": 0
+      },
+      {
+        "id": "612221115",
+        "display_name": "Music+",
+        "tabName": "quickApp",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221115_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221115_aod.png",
+        "introduction": "* MiFaceDown앱 0.9.16버전 이상과 연동하여 사용하실 수 있습니다.\n\n썸네일이 배경으로 표시되는 음악앱입니다.\n\n워치모델간 호환성을 높이기 위해 음악정보를 불러올때 앱이 켜지도록 설계되었습니다.\n: 따라서 워치가 재연결되는 등의 상황에서 앱이 자동으로 실행될 수 있습니다\n\n자세한내용은 아래를 참고해주세요.\nhttps://github.com/maga32/RedmiWatch-QuickApps/tree/main/RedmiWatch-MusicPlus",
+        "publish_name": "룽즈",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221115.rpk",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "611171722",
         "display_name": "DailyBrief_v.3.0_Classic",
         "tabName": "watchface",
