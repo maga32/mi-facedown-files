@@ -10,6 +10,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "612251502",
+        "display_name": "심플",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.q66cn/612251502_img.png",
+        "aod_icon": "",
+        "introduction": "심플",
+        "publish_name": "래떼샷추가",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.q66cn/612251502.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "612221115",
         "display_name": "Music+",
         "tabName": "quickApp",
