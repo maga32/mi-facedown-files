@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030041",
+        "display_name": "VAC_GR",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030041_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030041_aod.png",
+        "introduction": "VAC_GR_RW5",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030041.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030040",
         "display_name": "Timex_Harry",
         "tabName": "watchface",
