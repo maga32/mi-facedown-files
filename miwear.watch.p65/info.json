@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030039",
+        "display_name": "TAG_Split",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030039_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030039_aod.png",
+        "introduction": "TAG_Split_RW56",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030039.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030038",
         "display_name": "RX_OYSTER_2026",
         "tabName": "watchface",
