@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030027",
+        "display_name": "BULOVA_RAC",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030027_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030027_aod.png",
+        "introduction": "BULOVA_RAC_RW56",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030027.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030025",
         "display_name": "BT_Concorde",
         "tabName": "watchface",
