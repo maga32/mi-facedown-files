@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030019",
+        "display_name": "0317_SWATCH_EARTHPHASE",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030019_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030019_aod.png",
+        "introduction": "0317_SWATCH_EARTHPHASE_SILVER_SNOWFLAKE_RW56_v03",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030019.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030018",
         "display_name": "AST_HAD001",
         "tabName": "watchface",
