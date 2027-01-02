@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030036",
+        "display_name": "SEI_AST",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030036_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030036_aod.png",
+        "introduction": "SEI_AST_RW5",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030036.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030035",
         "display_name": "SEI_AST",
         "tabName": "watchface",
