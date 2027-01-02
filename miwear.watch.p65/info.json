@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030030",
+        "display_name": "GUCCI",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030030_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030030_aod.png",
+        "introduction": "GUCCI_RW56",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030030.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030029",
         "display_name": "KINGS",
         "tabName": "watchface",
