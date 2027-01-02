@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030018",
+        "display_name": "AST_HAD001",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030018_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030018_aod.png",
+        "introduction": "AST_HAD001_RW56",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030018.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030015",
         "display_name": "0304_HUBLOT_XIAOMI_XMAS",
         "tabName": "watchface",
