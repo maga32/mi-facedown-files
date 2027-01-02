@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030023",
+        "display_name": "AV28",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030023_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030023_aod.png",
+        "introduction": "AV28_RW5",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030023.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030022",
         "display_name": "0317_SWATCH_EARTHPHASE",
         "tabName": "watchface",
