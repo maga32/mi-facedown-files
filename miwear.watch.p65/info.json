@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030013",
+        "display_name": "0280_CASIO_RETRO",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030013_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030013_aod.png",
+        "introduction": "0280_CASIO_RETRO_LCD_RW56_v03",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030013.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701010050",
         "display_name": "RW6 Excel Report",
         "tabName": "watchface",
@@ -20,7 +32,7 @@
         "publish_name": "대니얼K",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701010050.bin",
         "price": 0,
-        "download_count": 6
+        "download_count": 7
       },
       {
         "id": "612221120",
@@ -32,7 +44,7 @@
         "publish_name": "룽즈",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/612221120.rpk",
         "price": 0,
-        "download_count": 33
+        "download_count": 34
       },
       {
         "id": "612221115",
@@ -56,7 +68,7 @@
         "publish_name": "봉사",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611171722.bin",
         "price": 0,
-        "download_count": 172
+        "download_count": 173
       },
       {
         "id": "611231950",
@@ -128,7 +140,7 @@
         "publish_name": "청소용브러쉬",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611041945.bin",
         "price": 0,
-        "download_count": 75
+        "download_count": 76
       },
       {
         "id": "611042236",
@@ -164,7 +176,7 @@
         "publish_name": "청소용브러쉬",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611042201.bin",
         "price": 0,
-        "download_count": 22
+        "download_count": 23
       },
       {
         "id": "611042151",
@@ -176,7 +188,7 @@
         "publish_name": "청소용브러쉬",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/611042151.bin",
         "price": 0,
-        "download_count": 70
+        "download_count": 72
       },
       {
         "id": "611022305",
@@ -248,7 +260,7 @@
         "publish_name": "룽즈",
         "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/lchz.watch.n65/611022249.rpk",
         "price": 0,
-        "download_count": 78
+        "download_count": 80
       },
       {
         "id": "610271048",
