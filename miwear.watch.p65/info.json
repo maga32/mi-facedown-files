@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030015",
+        "display_name": "0304_HUBLOT_XIAOMI_XMAS",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030015_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030015_aod.png",
+        "introduction": "0304_HUBLOT_XIAOMI_XMAS_SKEL_RW56_v03",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030015.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030013",
         "display_name": "0280_CASIO_RETRO",
         "tabName": "watchface",
