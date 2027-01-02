@@ -11,6 +11,18 @@
     },
     "feed_watchface_list": [
       {
+        "id": "701030048",
+        "display_name": "MTP195",
+        "tabName": "watchface",
+        "icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030048_img.png",
+        "aod_icon": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030048_aod.png",
+        "introduction": "MTP195_RW5",
+        "publish_name": "wonsiin",
+        "config_file": "https://raw.githubusercontent.com/maga32/mi-facedown-files/main/miwear.watch.p65/701030048.bin",
+        "price": 0,
+        "download_count": 0
+      },
+      {
         "id": "701030047",
         "display_name": "Dolphin_Z",
         "tabName": "watchface",
